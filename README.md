@@ -1,10 +1,10 @@
-# Portfolio Template
+# Portfolio
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![Status](https://img.shields.io/badge/status-unfilled%20template-yellow)
+![Status](https://img.shields.io/badge/status-filled-brightgreen)
 
-A mobile-first HTML/CSS portfolio template, originally distributed for a "Web Concentration Portfolio 1" course assignment. **As committed, this is still the unmodified starter template** — placeholder name, placeholder images, and lorem-ipsum-style project descriptions — not a completed personal portfolio site. See [Current State](#current-state) below.
+A mobile-first HTML/CSS portfolio template, originally distributed for a "Web Concentration Portfolio 1" course assignment. The template is now filled in as Tejas Nagmote's personal portfolio: real name, GitHub-hosted images, and descriptions of actual projects (Daily Task Manager, QuickChat, ng-log contributions, Hemophilia risk predictor, Dockerized load balancing).
 
 ## Table of Contents
 
