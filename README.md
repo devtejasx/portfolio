@@ -20,16 +20,13 @@ A mobile-first HTML/CSS portfolio template, originally distributed for a "Web Co
 
 ## Current State
 
-Verified directly against `index.html` and `styles.css`: every section still contains the template author's placeholder content —
+The template has been personalized end to end:
 
-- `<title>Put Your Name Here</title>` and `<h1>Your<br>Name<br>Portfolio</h1>`
-- Dummy images (`dummyimage.com`, `placehold.it`) instead of real project screenshots or a profile photo
-- Filler "hipster ipsum" text in the featured project description
-- Four "Project Title" placeholder cards, all with identical placeholder role/description text
-- A generic "About Me" bio ("Fixie owner, father of 3, fender owner...") and placeholder contact info (`123-456-7890`)
-- Git history is a single commit ("Add files via upload") — consistent with the template having been downloaded and committed as-is, not yet personalized
-
-If you're using this repo as your actual portfolio, treat it as a starting point to fill in, not a finished site.
+- Title, header, and footer carry the real name (Tejas Nagmote)
+- Profile/logo images come from the GitHub avatar; project tiles use GitHub OpenGraph repository cards (no local image assets required)
+- The featured project and all four project cards describe real repositories with working links
+- About/skills text matches the GitHub profile; contact is email + GitHub
+- `lang` attribute added and the malformed `<meta description=...>` fixed
 
 ## Tech Stack
 
